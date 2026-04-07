@@ -1,6 +1,6 @@
-# AI Digital Memory
+# MINDSPACE
 
-AI Digital Memory is a complete end-to-end browser memory system:
+MINDSPACE is a complete end-to-end browser memory system:
 - Chrome Extension side panel built with React + Vite + Tailwind
 - FastAPI backend with RAG pipeline
 - ChromaDB as the only database for vectors and metadata
