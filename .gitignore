@@ -1,0 +1,50 @@
+# Virtual environments
+vspace/
+.mindspace/
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Python testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Environment variables
+.env
+.env.local
+
+# Frontend build and dependencies
+front-end-proto/node_modules/
+front-end-proto/dist/
+front-end-proto/.vite/
+
+# Database files
+*.sqlite3
+*.db
+chroma_db/
+backend/chroma_db/
+
+# Logs
+*.log
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+# Root dependency wrapper
+# Installs the backend dependency set.
+-r backend/requirements.txt

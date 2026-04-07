@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styling for AI Digital Memory side panel.
+ */
+
+:root {
+  color-scheme: dark;
+  --bg: #0f0f0f;
+  --panel: #1a1a1a;
+  --elevated: #242424;
+  --primary: #8b5cf6;
+  --secondary: #06b6d4;
+  --text-main: #f4f4f4;
+  --text-muted: #9ca3af;
+  --border: #2a2a2a;
+  --success: #10b981;
+  --danger: #ef4444;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(6, 182, 212, 0.12), transparent 42%),
+    radial-gradient(circle at 100% 100%, rgba(139, 92, 246, 0.16), transparent 45%),
+    var(--bg);
+  color: var(--text-main);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.panel-shell {
+  border-left: 1px solid var(--border);
+  background: linear-gradient(180deg, #171717 0%, #121212 100%);
+}
+
+.theme-light {
+  background: linear-gradient(180deg, #f3f4f6 0%, #e5e7eb 100%) !important;
+  color: #111827 !important;
+}
+
+.theme-light .bg-panelBg {
+  background-color: #f3f4f6 !important;
+}
+
+.theme-light .bg-elevated,
+.theme-light .bg-\[\#121212\],
+.theme-light .bg-\[\#131313\],
+.theme-light .bg-\[\#141414\],
+.theme-light .bg-\[\#111111\] {
+  background-color: #ffffff !important;
+}
+
+.theme-light .text-textMain {
+  color: #111827 !important;
+}
+
+.theme-light .text-textMuted {
+  color: #4b5563 !important;
+}
+
+.theme-light .border-line {
+  border-color: #d1d5db !important;
+}
+
+.theme-light .panel-shell {
+  border-left-color: #d1d5db !important;
+}
+
+.theme-light .scrollbar-dark::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+.theme-light .scrollbar-dark::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+}
+
+.theme-light .scrollbar-dark::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+button,
+input,
+textarea {
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, opacity 150ms ease,
+    transform 150ms ease;
+}
+
+.scrollbar-dark::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+.scrollbar-dark::-webkit-scrollbar-thumb {
+  background: #323232;
+  border-radius: 999px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-thumb:hover {
+  background: #474747;
+}
+
+@media (max-width: 420px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+  }
+}
