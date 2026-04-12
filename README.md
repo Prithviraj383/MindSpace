@@ -1,4 +1,4 @@
-# MINDSPACE
+# MINDSPACE(v2- in progress)
 
 MINDSPACE is a complete end-to-end browser memory system:
 - Chrome Extension side panel built with React + Vite + Tailwind
