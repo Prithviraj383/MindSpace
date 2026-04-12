@@ -2,7 +2,7 @@
 
 MINDSPACE is a complete end-to-end browser memory system:
 - Chrome Extension side panel built with React + Vite + Tailwind
-- FastAPI backend with RAG pipeline
+- FastAPI backend with end-to-end RAG pipeline
 - ChromaDB as the only database for vectors and metadata
 - Groq LLaMA-3.3 for grounded answers over saved pages
 
@@ -12,7 +12,7 @@ MINDSPACE is a complete end-to-end browser memory system:
 1. User clicks Save Page to Memory in side panel
 2. Content script extracts clean text (Readability + fallback)
 3. Background worker posts payload to backend `/ingest`
-4. Backend chunks text, embeds with MiniLM, stores in ChromaDB
+4. Backend chunks text, embeds with sentence transformers, stores in ChromaDB
 5. Backend returns `success` or `duplicate`
 6. UI shows confirmation state
 
@@ -104,3 +104,5 @@ Implemented and verified:
 ## Validation Queries
 
 Use `TEST_QUERIES.md` to run all query categories and evaluate response quality.
+
+NOTE: this repo contains the code of v1 which was originally in private repo of hackathon , the v2 code also will be in this repo only.
